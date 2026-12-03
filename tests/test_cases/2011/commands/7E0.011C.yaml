@@ -1,0 +1,109 @@
+command_id: 7E0.011C
+test_cases:
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: 7E803411C0B
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E803410D00
+    7E8044110016B
+    7E804410C0A4F
+    7E8064100BE3FB813
+    7E804410C0A64
+    7E803410D00
+    7E80441100169
+    7E80641010007E524
+    7E80441423A07
+    7E80441448000
+    7E804410C0A5C
+    7E803410D00
+    7E80441100169
+    7E804410C0A52
+    7E803410D00
+    7E80441100169
+    7E8064100BE3FB813
+    7E804410C0A4C
+    7E803412F7E
+    7E803410D00
+    7E80441100169
+    7E804410C0A26
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E803410D00
+    7E8044110017F
+    7E804410C0A43
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E803410D00
+    7E804411001C3
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E803410D51
+    7E80441100AF5
+    7E804410C168A
+    7E8064100BE3FB813
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E803412FB4
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E804410C0A1F
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E804410C0A25
+    7E803410D00
+    7E8044110017A
+    7E80441448000
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E804410C14A9
+    7E803410D4F
+    7E80441100710
+    7E80641010007E524
+    7E80441423247
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E80441423392
+    7E80441448000
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E80441448000
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E8064100BE3FB813
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E803411C0B
+    7E8064100BE3FB813
+    7E804410C1429
+    7E803410D49
+    7E8044110048E
+    7E8044142354A
+- expected_values:
+    OBDSUP: JOBD & OBD II
+  response: |-
+    7E804410C0A38
+    7E803411C0B

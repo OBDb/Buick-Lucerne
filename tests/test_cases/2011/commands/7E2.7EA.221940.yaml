@@ -1,0 +1,45 @@
+command_id: 7E2.7EA.221940
+test_cases:
+- expected_values:
+    LUCERNE_ATF_T: 15
+  response: 7EA0462194037
+- expected_values:
+    LUCERNE_ATF_T: 18
+  response: |-
+    7EA046219403A
+    7EA06410080000001
+- expected_values:
+    LUCERNE_ATF_T: 41
+  response: |-
+    7EA0462194051
+    7EA0441423AB0
+- expected_values:
+    LUCERNE_ATF_T: 78
+  response: |-
+    7EA0462194076
+    7EA06410100040000
+- expected_values:
+    LUCERNE_ATF_T: 80
+  response: |-
+    7EA0462194078
+    7EA0441423619
+- expected_values:
+    LUCERNE_ATF_T: 81
+  response: |-
+    7EA0462194079
+    7EA06410080000001
+- expected_values:
+    LUCERNE_ATF_T: 84
+  response: |-
+    7EA046219407C
+    7EA044142388A
+    7EA06410100040000
+    7EA06410080000001
+- expected_values:
+    LUCERNE_ATF_T: 85
+  response: |-
+    7EA046219407D
+    7EA044142383F
+- expected_values:
+    LUCERNE_ATF_T: 88
+  response: 7EA0462194080

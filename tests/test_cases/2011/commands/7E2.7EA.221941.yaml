@@ -1,0 +1,57 @@
+command_id: 7E2.7EA.221941
+test_cases:
+- expected_values:
+    LUCERNE_TRANS_ISS: 0
+  response: 7EA056219410000
+- expected_values:
+    LUCERNE_TRANS_ISS: 0
+  response: |-
+    7EA056219410000
+    7EA06410080000001
+- expected_values:
+    LUCERNE_TRANS_ISS: 0
+  response: |-
+    7EA056219410000
+    7EA06410100040000
+    7EA06410080000001
+- expected_values:
+    LUCERNE_TRANS_ISS: 1417
+  response: |-
+    7EA056219411624
+    7EA044142388A
+- expected_values:
+    LUCERNE_TRANS_ISS: 1981
+  response: |-
+    7EA056219411EF4
+    7EA06410080000001
+- expected_values:
+    LUCERNE_TRANS_ISS: 2093.5
+  response: |-
+    7EA0562194120B6
+    7EA044142383F
+- expected_values:
+    LUCERNE_TRANS_ISS: 2559.5
+  response: 7EA0562194127FE
+- expected_values:
+    LUCERNE_TRANS_ISS: 2859.75
+  response: |-
+    7EA056219412CAF
+    7EA06410100040000
+- expected_values:
+    LUCERNE_TRANS_ISS: 3366.25
+  response: |-
+    7EA056219413499
+    7EA06410080000001
+- expected_values:
+    LUCERNE_TRANS_ISS: 4574.5
+  response: 7EA05621941477A
+- expected_values:
+    LUCERNE_TRANS_ISS: 0
+  response: |-
+    7EA06410080000001
+    7EA056219410000
+- expected_values:
+    LUCERNE_TRANS_ISS: 2670.5
+  response: |-
+    7EA06410080000001
+    7EA0562194129BA

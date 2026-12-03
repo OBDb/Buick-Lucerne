@@ -1,0 +1,477 @@
+command_id: 7E0.0101
+test_cases:
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 0
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 0
+    O2S_SUP: 1
+  response: 7E80641010007E500
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 0
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 0
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E500
+    7E803410D3F
+    7E80441100389
+    7E804410C1797
+    7E8064100BE3FB813
+    7E804410C17AC
+    7E803410D3F
+    7E8044110038B
+    7E803412F89
+    7E80441448000
+    7E804410C17B1
+    7E803410D3F
+    7E80441100387
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 0
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 0
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E500
+    7E804410C179B
+    7E803410D38
+    7E80441100877
+    7E8064100BE3FB813
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 0
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 0
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E500
+    7E8044142386A
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 0
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 0
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E500
+    7E8064100BE3FB813
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 1
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 1
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E524
+    7E803410D00
+    7E80441100172
+    7E804410C0A41
+    7E803412F97
+    7E8064100BE3FB813
+    7E804410C0A43
+    7E803410D00
+    7E80441100171
+    7E80641010007E524
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 1
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 1
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E524
+    7E803410D00
+    7E80441100176
+    7E804410C0A2B
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 1
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 1
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E524
+    7E803410D00
+    7E8044110024F
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 1
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 1
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E524
+    7E804410C09FF
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 1
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 1
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E524
+    7E804410C0A30
+    7E803410D00
+    7E80441100192
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 1
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 1
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E524
+    7E804410C0A84
+    7E803410D00
+    7E80441100181
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 1
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 1
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E524
+    7E804410C0AFC
+    7E803410D00
+    7E8044110021C
+    7E80641010007E524
+    7E80441423999
+    7E804410C0AE8
+    7E803410D00
+    7E8044110021B
+    7E804410C0AF3
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 0
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 1
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 0
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 1
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E524
+    7E804410C100A
+    7E803410D40
+    7E8044110024A
+    7E803412F4D
+    7E804410C0FA9
+    7E8064100BE3FB813
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 1
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 1
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 1
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 1
+    O2S_SUP: 1
+  response: 7E80641010007E565
+- expected_values:
+    ACRF_RDY: 0
+    ACRF_SUP: 0
+    AIR_RDY: 0
+    AIR_SUP: 0
+    CAT_RDY: 1
+    CAT_SUP: 1
+    CCM_RDY: 0
+    CCM_SUP: 1
+    CIM_SUP: SPARK
+    DTC_CNT: 0
+    EGR_RDY: 0
+    EGR_SUP: 1
+    EVAP_RDY: 1
+    EVAP_SUP: 1
+    FUEL_RDY: 0
+    FUEL_SUP: 1
+    HCAT_RDY: 0
+    HCAT_SUP: 0
+    HTR_RDY: 1
+    HTR_SUP: 1
+    MIL: 0
+    MIS_RDY: 0
+    MIS_SUP: 1
+    O2S_RDY: 1
+    O2S_SUP: 1
+  response: |-
+    7E80641010007E565
+    7E804410C0A37
+    7E803410D00
+    7E80441100193

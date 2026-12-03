@@ -1,0 +1,58 @@
+command_id: 7E2.7EA.221991|fc=1
+test_cases:
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: 0
+  response: 7EA056219910000
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: 13.5
+  response: |-
+    7EA05621991006C
+    7EA06410080000001
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: 21.75
+  response: |-
+    7EA0562199100AE
+    7EA044142388A
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: 31.125
+  response: |-
+    7EA0562199100F9
+    7EA06410080000001
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: 63.875
+  response: 7EA0562199101FF
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: 206.5
+  response: |-
+    7EA056219910674
+    7EA06410100040000
+    7EA06410080000001
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: 275.75
+  response: |-
+    7EA05621991089E
+    7EA04414237F4
+    7EA06410080000001
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: 318.75
+  response: |-
+    7EA0562199109F6
+    7EA0441423920
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: 750.875
+  response: |-
+    7EA056219911777
+    7EA06410100040000
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: -31.375
+  response: 7EA05621991FF05
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: -30.75
+  response: |-
+    7EA05621991FF0A
+    7EA06410080000001
+- expected_values:
+    LUCERNE_TC_SLIP_VSS: 82.75
+  response: |-
+    7EA06410080000001
+    7EA056219910296

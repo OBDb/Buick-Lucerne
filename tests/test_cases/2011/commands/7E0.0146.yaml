@@ -1,0 +1,39 @@
+command_id: 7E0.0146
+test_cases:
+- expected_values:
+    AAT: 0
+  response: "0146\n7E8 03 41 46 28 "
+- expected_values:
+    AAT: 0
+  response: |-
+    0146
+    7E803414628
+- expected_values:
+    AAT: 0
+  response: '7E803414628'
+- expected_values:
+    AAT: 14
+  response: |-
+    7E803414636
+    7E8064100BE3FB813
+- expected_values:
+    AAT: 20
+  response: |-
+    7E80341463C
+    7E80441448000
+- expected_values:
+    AAT: 28
+  response: |-
+    7E803414644
+    7E803410D47
+    7E804411004FC
+- expected_values:
+    AAT: 35
+  response: |-
+    7E80341464B
+    7E803410D00
+    7E80441100184
+    7E8064100BE3FB813
+- expected_values:
+    AAT: 41
+  response: '7E803414651'

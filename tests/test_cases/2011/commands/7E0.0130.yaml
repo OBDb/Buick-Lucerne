@@ -1,0 +1,32 @@
+command_id: 7E0.0130
+test_cases:
+- expected_values:
+    WARM_UPS: 2
+  response: '7E803413002'
+- expected_values:
+    WARM_UPS: 26
+  response: |-
+    7E80341301A
+    7E803410D00
+    7E804411001C8
+- expected_values:
+    WARM_UPS: 45
+  response: |-
+    7E80341302D
+    7E8064100BE3FB813
+- expected_values:
+    WARM_UPS: 55
+  response: |-
+    7E803413037
+    7E803410D13
+- expected_values:
+    WARM_UPS: 89
+  response: |-
+    7E803413059
+    7E8064100BE3FB813
+    7E804410C17A2
+    7E803410D3F
+    7E8044110038E
+- expected_values:
+    WARM_UPS: 172
+  response: 7E8034130AC
