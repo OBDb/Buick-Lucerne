@@ -1,0 +1,16 @@
+command_id: 7E0.0103
+test_cases:
+- expected_values:
+    FUELSYS1: CL
+    FUELSYS2: 'OFF'
+  response: '7E80441030200'
+- expected_values:
+    FUELSYS1: CL
+    FUELSYS2: 'OFF'
+  response: |-
+    7E80441030200
+    7E803412FB0
+    7E804410C2357
+    7E803410D3D
+    7E80441101436
+    7E804410C21F3

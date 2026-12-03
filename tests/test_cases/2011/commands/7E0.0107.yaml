@@ -1,0 +1,10 @@
+command_id: 7E0.0107
+test_cases:
+- expected_values:
+    LONGFT1: -3.90625
+  response: |-
+    7E80341077B
+    7E803410D00
+    7E8044110017A
+    7E804410C0A11
+    7E8064100BE3FB813

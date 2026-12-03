@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Buick_Lucerne"
+
+generations:
+  - name: "First Generation"
+    start_year: 2006
+    end_year: 2011
+    description: "Full-size sedan on GM's G platform, shared with the Cadillac DTS. Engines were the 3.8 L 3800 Series III V6, a 3.9 L V6 from 2009, and the 4.6 L Northstar V8, all with a four-speed 4T65-E or 4T80-E automatic."

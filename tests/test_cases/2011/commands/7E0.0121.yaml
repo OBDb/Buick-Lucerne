@@ -1,0 +1,44 @@
+command_id: 7E0.0121
+test_cases:
+- expected_values:
+    MIL_DIST: 0
+  response: '7E80441210000'
+- expected_values:
+    MIL_DIST: 0
+  response: |-
+    7E80441210000
+    7E803412F4D
+    7E803410D00
+    7E80441100195
+    7E8064100BE3FB813
+- expected_values:
+    MIL_DIST: 0
+  response: |-
+    7E80441210000
+    7E803412F6A
+    7E8064100BE3FB813
+- expected_values:
+    MIL_DIST: 0
+  response: |-
+    7E80441210000
+    7E804410C0A43
+- expected_values:
+    MIL_DIST: 0
+  response: |-
+    7E80441210000
+    7E804410C0A68
+    7E803410D00
+    7E804411001AF
+    7E803412F5C
+    7E804414238BD
+- expected_values:
+    MIL_DIST: 0
+  response: |-
+    7E80441210000
+    7E80441423A23
+    7E80441448000
+- expected_values:
+    MIL_DIST: 0
+  response: |-
+    7E80441210000
+    7E8064100BE3FB813

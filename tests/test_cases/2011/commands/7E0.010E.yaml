@@ -1,0 +1,14 @@
+command_id: 7E0.010E
+test_cases:
+- expected_values:
+    SPARKADV: 19.5
+  response: |-
+    7E803410EA7
+    7E80441448000
+    7E80441423962
+    7E803412F95
+    7E804410C0A29
+    7E803410D00
+    7E8044110017A
+    7E804410C0A29
+    7E8064100BE3FB813

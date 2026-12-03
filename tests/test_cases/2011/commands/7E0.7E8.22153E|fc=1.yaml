@@ -1,0 +1,494 @@
+command_id: 7E0.7E8.22153E|fc=1
+test_cases:
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E803410D1C
+    7E80462153E00
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E804410C0DF6
+    7E80462153E00
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E804410C17DB
+    7E80462153E00
+    7E80441423999
+    7E803410D3F
+    7E804411003EE
+    7E803412FD2
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E804411006C0
+    7E80462153E00
+    7E803412FB4
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E804411009CC
+    7E80462153E00
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80441448000
+    7E80462153E00
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: 7E80462153E00
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D00
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D00
+    7E8044110017B
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D00
+    7E80441100181
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D00
+    7E804411001AA
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D00
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D07
+    7E804411001E9
+    7E804410C0AD7
+    7E803412F9A
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D0A
+    7E80441448000
+    7E804410C113B
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D2F
+    7E8044110026B
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D2F
+    7E8044110156D
+    7E80441448000
+    7E803412FCB
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D34
+    7E80441101D65
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D36
+    7E80441101CFC
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D38
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D3A
+    7E804411003C2
+    7E803412FE4
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D3C
+    7E80441100603
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D3D
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D3D
+    7E80441100487
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D3E
+    7E804410C0DD5
+    7E803412FE7
+    7E804411001C2
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D3E
+    7E8044110073A
+    7E8064100BE3FB813
+    7E804410C1706
+    7E803410D3E
+    7E80441100697
+    7E804410C16FF
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D44
+    7E804411001BE
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803410D56
+    7E80441100541
+    7E80641010007E500
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803412FC8
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E803412FE0
+    7E80441100277
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C0968
+    7E803410D00
+    7E804411001AE
+    7E80641010007E500
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C0985
+    7E803410D00
+    7E804411001B4
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C0A2E
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C0B29
+    7E803410D00
+    7E80441448000
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C0B40
+    7E803410D08
+    7E8044110022F
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C0BA1
+    7E8064100BE3FB813
+    7E803410D1C
+    7E80441100214
+    7E803412FA4
+    7E80441448000
+    7E804410C0B65
+    7E80641010007E500
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C0C5F
+    7E803410D32
+    7E804411001C3
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C0D09
+    7E803410D21
+    7E8044110021B
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C0D1D
+    7E803410D11
+    7E804411001D3
+    7E804414232D0
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C0D32
+    7E80441423A07
+    7E803410D36
+    7E804411001CB
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C11BD
+    7E8044110030F
+    7E803410D44
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C1334
+    7E803410D49
+    7E8044110064D
+    7E80641010007E500
+    7E80441448000
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C13E4
+    7E803410D34
+    7E8044110031D
+    7E80641010007E500
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C1467
+    7E803410D18
+    7E80441448000
+    7E80441100430
+    7E804414238F4
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C14EB
+    7E803410D52
+    7E804411001C4
+    7E80441448000
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C1518
+    7E80441100446
+    7E803412FEC
+    7E803410D37
+    7E804414239B5
+    7E804410C15CB
+    7E80441448000
+    7E804411003FF
+    7E803410D37
+    7E804410C15AA
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C17E3
+    7E80441100967
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C1968
+    7E803410D40
+    7E803412FBF
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C1E75
+    7E80641010007E500
+    7E803410D16
+    7E80441100BE8
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C1ED6
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C1FFE
+    7E803410D32
+    7E80441101071
+    7E803412F86
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C207C
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C216E
+    7E803410D49
+    7E804411010A6
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804410C2185
+    7E803410D28
+    7E80441100FE6
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E80441100176
+    7E804410C0A2A
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E8044110018A
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804411001B1
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804411001D0
+    7E804410C09D0
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E80441100202
+    7E804410C0B20
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E8044110024C
+    7E804410C0D2F
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E80441100254
+    7E8044142373A
+    7E804410C0ABF
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E80441100262
+    7E80441448000
+    7E803410D3F
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804411002D0
+    7E80441448000
+    7E804410C0AEB
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E80441423323
+    7E80441448000
+    7E804410C0BFE
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804414235B8
+    7E804410C1785
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E804414239B5
+    7E80441448000
+    7E804410C0A48
+    7E803410D00
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E80441448000
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E8064100BE3FB813
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E80641010007E500
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E80641010007E500
+    7E803410D40
+    7E80441423A23
+    7E804411004E6
+    7E80441448000
+    7E804410C14BE
+    7E803412FD1
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E80462153E00
+    7E80641010007E500
+    7E804410C0965
+    7E803410D00
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: 7E80462153E28
+- expected_values:
+    LUCERNE_EOT_ALT: 0
+  response: |-
+    7E8064100BE3FB813
+    7E80462153E00

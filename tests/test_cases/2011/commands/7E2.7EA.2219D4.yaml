@@ -1,0 +1,41 @@
+command_id: 7E2.7EA.2219D4
+test_cases:
+- expected_values:
+    LUCERNE_CLU_SLIP_C3_RING: 0
+  response: 7EA056219D40000
+- expected_values:
+    LUCERNE_CLU_SLIP_C3_RING: 0
+  response: |-
+    7EA056219D40000
+    7EA06410080000001
+- expected_values:
+    LUCERNE_CLU_SLIP_C3_RING: 0
+  response: |-
+    7EA056219D40000
+    7EA06410100040000
+- expected_values:
+    LUCERNE_CLU_SLIP_C3_RING: 1257.5
+  response: |-
+    7EA056219D413A6
+    7EA0441423AE2
+- expected_values:
+    LUCERNE_CLU_SLIP_C3_RING: 1264.25
+  response: |-
+    7EA056219D413C1
+    7EA04414239CE
+- expected_values:
+    LUCERNE_CLU_SLIP_C3_RING: 1663.25
+  response: 7EA056219D419FD
+- expected_values:
+    LUCERNE_CLU_SLIP_C3_RING: 2298
+  response: |-
+    7EA056219D423E8
+    7EA06410080000001
+- expected_values:
+    LUCERNE_CLU_SLIP_C3_RING: 3144.25
+  response: |-
+    7EA056219D43121
+    7EA06410100040000
+- expected_values:
+    LUCERNE_CLU_SLIP_C3_RING: 4171.5
+  response: 7EA056219D4412E

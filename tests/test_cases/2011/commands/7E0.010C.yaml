@@ -1,0 +1,1112 @@
+command_id: 7E0.010C
+test_cases:
+- expected_values:
+    RPM: 793.25
+  response: |-
+    7E803410D0A
+    7E804410C0C65
+    7E803412FA9
+- expected_values:
+    RPM: 811.75
+  response: |-
+    7E803410D0F
+    7E804410C0CAF
+    7E80441448000
+- expected_values:
+    RPM: 1334.5
+  response: |-
+    7E803410D15
+    7E804410C14DA
+- expected_values:
+    RPM: 684.25
+  response: |-
+    7E803412FE7
+    7E804410C0AB1
+- expected_values:
+    RPM: 0
+  response: 7E804410C0000
+- expected_values:
+    RPM: 578.5
+  response: |-
+    7E804410C090A
+    7E803410D02
+    7E8044110024B
+    7E80641010007E500
+- expected_values:
+    RPM: 587.25
+  response: |-
+    7E804410C092D
+    7E804410C092D
+- expected_values:
+    RPM: 592
+  response: |-
+    7E804410C0940
+    7E803410D00
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 595.25
+  response: |-
+    7E804410C094D
+    7E80641010007E500
+    7E804410C094D
+- expected_values:
+    RPM: 597.25
+  response: |-
+    7E804410C0955
+    7E804410C0955
+    7E804411001A7
+- expected_values:
+    RPM: 599.5
+  response: |-
+    7E804410C095E
+    7E804410C095E
+    7E803410D00
+    7E804411001A3
+- expected_values:
+    RPM: 605.25
+  response: |-
+    7E804410C096F
+    7E803410D00
+    7E804411001A8
+    7E804410C0975
+- expected_values:
+    RPM: 604.75
+  response: |-
+    7E804410C0973
+    7E803410D00
+    7E8044110019D
+    7E803412FBF
+- expected_values:
+    RPM: 605.25
+  response: |-
+    7E804410C0975
+    7E803410D00
+    7E804411001B0
+- expected_values:
+    RPM: 609.25
+  response: |-
+    7E804410C0982
+    7E804410C0985
+    7E80641010007E500
+- expected_values:
+    RPM: 609
+  response: |-
+    7E804410C0984
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 609.5
+  response: |-
+    7E804410C0986
+    7E804411001B4
+- expected_values:
+    RPM: 614.75
+  response: |-
+    7E804410C09A1
+    7E804411001FD
+    7E804410C099B
+- expected_values:
+    RPM: 622.25
+  response: |-
+    7E804410C09BA
+    7E8044142359D
+    7E804410C09B9
+- expected_values:
+    RPM: 624.25
+  response: |-
+    7E804410C09C1
+    7E803412FB9
+- expected_values:
+    RPM: 628.75
+  response: |-
+    7E804410C09C9
+    7E804410C09D3
+    7E803410D00
+    7E8044110017F
+- expected_values:
+    RPM: 627
+  response: |-
+    7E804410C09CA
+    7E803410D00
+    7E804411001EC
+    7E80441448E40
+    7E804410C09CC
+- expected_values:
+    RPM: 631.75
+  response: |-
+    7E804410C09D4
+    7E8064100BE3FB813
+    7E804410C09DF
+    7E803410D00
+    7E804411001C4
+- expected_values:
+    RPM: 637.75
+  response: |-
+    7E804410C09F7
+    7E804411001CF
+- expected_values:
+    RPM: 638.5
+  response: |-
+    7E804410C09FA
+    7E804410C09FA
+    7E803410D00
+    7E80441100180
+- expected_values:
+    RPM: 640.75
+  response: |-
+    7E804410C0A05
+    7E80641010007E500
+    7E804410C0A03
+    7E803410D00
+    7E8044110017F
+- expected_values:
+    RPM: 642.25
+  response: |-
+    7E804410C0A07
+    7E804410C0A09
+    7E803410D00
+    7E804411001B6
+    7E803412FC6
+- expected_values:
+    RPM: 648.5
+  response: |-
+    7E804410C0A09
+    7E804410C0A22
+    7E80441100177
+- expected_values:
+    RPM: 648.75
+  response: |-
+    7E804410C0A23
+    7E80441448000
+    7E803410D00
+    7E8044110018B
+- expected_values:
+    RPM: 649.25
+  response: |-
+    7E804410C0A25
+    7E80441100180
+- expected_values:
+    RPM: 650.75
+  response: |-
+    7E804410C0A2D
+    7E804410C0A4D
+    7E80441423642
+    7E803410D00
+    7E804411001E5
+    7E803412F73
+    7E80441448000
+    7E804410C0A2B
+- expected_values:
+    RPM: 651.25
+  response: |-
+    7E804410C0A2D
+    7E80441448000
+- expected_values:
+    RPM: 651.5
+  response: |-
+    7E804410C0A2E
+    7E803410D00
+- expected_values:
+    RPM: 654.25
+  response: |-
+    7E804410C0A39
+    7E804410C0A39
+    7E803410D00
+    7E80441100172
+    7E803412FA4
+    7E804414238F4
+- expected_values:
+    RPM: 656.75
+  response: |-
+    7E804410C0A43
+    7E80441100169
+    7E803412FC8
+- expected_values:
+    RPM: 657
+  response: |-
+    7E804410C0A44
+    7E804410C0A44
+    7E80441100179
+    7E80441448000
+- expected_values:
+    RPM: 647.25
+  response: |-
+    7E804410C0A4A
+    7E8044110016F
+    7E804410C0A1D
+    7E803410D00
+- expected_values:
+    RPM: 658.25
+  response: |-
+    7E804410C0A75
+    7E80441448000
+    7E804410C0A49
+- expected_values:
+    RPM: 674.25
+  response: |-
+    7E804410C0A89
+    7E80641010007E500
+- expected_values:
+    RPM: 684.5
+  response: |-
+    7E804410C0AAA
+    7E804411001CF
+    7E804410C0AB2
+- expected_values:
+    RPM: 678
+  response: |-
+    7E804410C0ABA
+    7E803410D00
+    7E804411001CE
+    7E804410C0A98
+    7E804414232ED
+- expected_values:
+    RPM: 693.25
+  response: |-
+    7E804410C0ADC
+    7E80441100236
+    7E804414238D8
+    7E804410C0AD5
+- expected_values:
+    RPM: 699
+  response: |-
+    7E804410C0AEC
+    7E803410D00
+    7E803412FBA
+- expected_values:
+    RPM: 697.75
+  response: |-
+    7E804410C0AF8
+    7E803410D00
+    7E803412FC2
+    7E80441100186
+    7E80441423A5A
+    7E80441448000
+    7E804410C0AE7
+- expected_values:
+    RPM: 702.25
+  response: |-
+    7E804410C0AF9
+    7E80641010007E500
+    7E80441423999
+    7E804410C0AF9
+- expected_values:
+    RPM: 703
+  response: |-
+    7E804410C0AFC
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 712.25
+  response: |-
+    7E804410C0B03
+    7E8064100BE3FB813
+    7E804410C0B21
+    7E803410D00
+    7E8044110026D
+- expected_values:
+    RPM: 710.5
+  response: |-
+    7E804410C0B08
+    7E804410C0AF8
+    7E8064100BE3FB813
+    7E804410C0AF0
+    7E803410D00
+    7E80441100273
+    7E80441448000
+    7E804410C0AE2
+    7E803410D00
+    7E80441100272
+    7E804410C0AE4
+    7E8064100BE3FB813
+    7E804410C0B1A
+    7E803410D00
+    7E80441100275
+- expected_values:
+    RPM: 707.25
+  response: |-
+    7E804410C0B0D
+    7E804410C0B0D
+    7E8044110018B
+    7E803412FF3
+- expected_values:
+    RPM: 708.5
+  response: |-
+    7E804410C0B11
+    7E803410D00
+    7E804410C0B12
+    7E803412FEB
+- expected_values:
+    RPM: 717.5
+  response: |-
+    7E804410C0B36
+    7E803410D03
+    7E80641010007E500
+- expected_values:
+    RPM: 725.75
+  response: |-
+    7E804410C0B57
+    7E803410D00
+    7E80441100272
+    7E803412F5B
+- expected_values:
+    RPM: 728.5
+  response: |-
+    7E804410C0B62
+    7E803410D00
+    7E804411001E8
+- expected_values:
+    RPM: 738.75
+  response: |-
+    7E804410C0B8C
+    7E804411001ED
+    7E804410C0B8B
+    7E804414232ED
+- expected_values:
+    RPM: 749.5
+  response: |-
+    7E804410C0BB6
+    7E804410C0BB6
+    7E803410D1E
+    7E804411001BB
+    7E80441448000
+- expected_values:
+    RPM: 765.75
+  response: |-
+    7E804410C0BF7
+    7E804410C0BF7
+    7E8044110026D
+- expected_values:
+    RPM: 768.75
+  response: |-
+    7E804410C0C03
+    7E803412FB2
+    7E804410C0C03
+- expected_values:
+    RPM: 774.25
+  response: |-
+    7E804410C0C19
+    7E80641010007E500
+    7E804414238BD
+    7E803410D26
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 764.75
+  response: |-
+    7E804410C0C2F
+    7E80441100273
+    7E80441448000
+    7E804410C0BF3
+    7E803410D11
+- expected_values:
+    RPM: 782.75
+  response: |-
+    7E804410C0C3B
+    7E803412FE6
+    7E80441448000
+- expected_values:
+    RPM: 690.75
+  response: |-
+    7E804410C0C46
+    7E804410C0C1B
+    7E803410D0E
+    7E8044142397D
+    7E804410C0BC1
+    7E8044110020A
+    7E8064100BE3FB813
+    7E804410C0B7F
+    7E803410D0D
+    7E80441100209
+    7E80641010007E500
+    7E804410C0B6B
+    7E80441448000
+    7E803410D0D
+    7E80441100207
+    7E804410C0B40
+    7E803410D0D
+    7E8064100BE3FB813
+    7E804410C0B25
+    7E80441100208
+    7E803412F75
+    7E803410D0C
+    7E804410C0B0C
+    7E80441100208
+    7E804410C0B18
+    7E803410D0C
+    7E8064100BE3FB813
+    7E804410C0ACB
+    7E803410D0C
+    7E80441100207
+- expected_values:
+    RPM: 767
+  response: |-
+    7E804410C0C50
+    7E8064100BE3FB813
+    7E804410C0C26
+    7E803410D21
+    7E804411001D0
+    7E80441423B89
+    7E804410C0BFA
+    7E803410D20
+    7E804411001CF
+    7E804410C0BE5
+    7E8064100BE3FB813
+    7E804410C0BFC
+    7E803410D1F
+    7E804411001CC
+- expected_values:
+    RPM: 794.75
+  response: |-
+    7E804410C0C6B
+    7E804411001CF
+    7E80441448000
+    7E804410C0C6B
+- expected_values:
+    RPM: 799.25
+  response: |-
+    7E804410C0C73
+    7E804410C0C7D
+    7E80441448000
+- expected_values:
+    RPM: 812.25
+  response: |-
+    7E804410C0CB1
+    7E804410C0CB1
+    7E80441100209
+    7E80441423A5A
+- expected_values:
+    RPM: 791.75
+  response: |-
+    7E804410C0CBD
+    7E8064100BE3FB813
+    7E804410C0CA0
+    7E803410D0C
+    7E804411001D8
+    7E80441423A07
+    7E804410C0C7D
+    7E803410D0C
+    7E804411001DA
+    7E804410C0C63
+    7E8064100BE3FB813
+    7E804410C0C4E
+    7E803410D0C
+    7E804411001DA
+    7E80441448000
+    7E804410C0C42
+    7E803410D0C
+    7E804411001DA
+    7E804410C0C52
+    7E803412FF3
+    7E8064100BE3FB813
+    7E804410C0C5F
+    7E803410D0D
+    7E804411001DA
+- expected_values:
+    RPM: 829.75
+  response: |-
+    7E804410C0CF7
+    7E803410D36
+    7E804411001C7
+    7E80641010007E500
+- expected_values:
+    RPM: 838.75
+  response: |-
+    7E804410C0D01
+    7E803410D35
+    7E804411001CB
+    7E804410C0D1B
+- expected_values:
+    RPM: 842.25
+  response: |-
+    7E804410C0D30
+    7E804414239B5
+    7E804410C0D29
+    7E80441100207
+- expected_values:
+    RPM: 859.75
+  response: |-
+    7E804410C0D6F
+    7E80441100241
+    7E80641010007E500
+- expected_values:
+    RPM: 877
+  response: |-
+    7E804410C0DAB
+    7E80441448000
+    7E804410C0DB4
+    7E803410D35
+    7E8044110022A
+- expected_values:
+    RPM: 803
+  response: |-
+    7E804410C0DBA
+    7E803410D05
+    7E804410C0DB6
+    7E803412FF0
+    7E8064100BE3FB813
+    7E804410C0DAD
+    7E803410D05
+    7E804411002D7
+    7E80441423885
+    7E804410C0D87
+    7E803410D05
+    7E804411002CC
+    7E804410C0D4A
+    7E803410D05
+    7E80441100281
+    7E8064100BE3FB813
+    7E804410C0CF8
+    7E80441448000
+    7E803410D04
+    7E80441100290
+    7E804410C0CA8
+    7E80641010007E500
+    7E803410D05
+    7E80441100291
+    7E804410C0C8C
+    7E803412FEE
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 870.25
+  response: |-
+    7E804410C0DC8
+    7E8064100BE3FB813
+    7E804410C0D99
+    7E803410D2F
+    7E80441100222
+- expected_values:
+    RPM: 883.25
+  response: |-
+    7E804410C0DCD
+    7E803410D38
+    7E80441100242
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 884.25
+  response: |-
+    7E804410C0DD8
+    7E803410D3F
+    7E804411001A7
+    7E804410C0DD1
+    7E803412FBF
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 895.75
+  response: |-
+    7E804410C0DFF
+    7E804411002CB
+- expected_values:
+    RPM: 913.75
+  response: |-
+    7E804410C0E25
+    7E804410C0E25
+    7E803410D0F
+    7E8044110021E
+    7E803412FDC
+    7E804410C0E48
+    7E803410D0F
+    7E80441100223
+    7E804410C0E47
+- expected_values:
+    RPM: 927.75
+  response: |-
+    7E804410C0E7F
+    7E804410C0E7F
+    7E80441448000
+- expected_values:
+    RPM: 932
+  response: |-
+    7E804410C0E90
+    7E803410D32
+    7E80441448000
+    7E80641010007E500
+- expected_values:
+    RPM: 945.5
+  response: |-
+    7E804410C0ED4
+    7E804414238D8
+    7E804410C0EC6
+    7E803410D40
+- expected_values:
+    RPM: 990.5
+  response: |-
+    7E804410C0F7A
+    7E804410C0F7A
+    7E803410D3A
+    7E8044110021D
+- expected_values:
+    RPM: 1016.25
+  response: |-
+    7E804410C0FE1
+    7E804410C0FE1
+- expected_values:
+    RPM: 1042.5
+  response: |-
+    7E804410C104A
+    7E803410D3D
+    7E803412FDB
+    7E80641010007E500
+    7E80441448000
+    7E8044110034C
+- expected_values:
+    RPM: 1043.5
+  response: |-
+    7E804410C105C
+    7E804410C104E
+    7E803410D19
+    7E8044110035C
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 1052.75
+  response: |-
+    7E804410C1071
+    7E803410D19
+    7E804411002FA
+    7E804410C1073
+- expected_values:
+    RPM: 1106.25
+  response: |-
+    7E804410C1149
+    7E80441100255
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 1130.75
+  response: |-
+    7E804410C11AB
+    7E803412FD3
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 1134.5
+  response: |-
+    7E804410C11BA
+    7E804410C11BA
+    7E803410D46
+    7E80441100225
+    7E80641010007E500
+- expected_values:
+    RPM: 1064
+  response: |-
+    7E804410C11C2
+    7E804411002C4
+    7E8064100BE3FB813
+    7E804410C11DC
+    7E803410D43
+    7E804414238D8
+    7E804411002C5
+    7E804410C11D9
+    7E803410D42
+    7E80441448000
+    7E804410C117C
+    7E804411002B7
+    7E803410D42
+    7E803412FE7
+    7E8064100BE3FB813
+    7E804410C10F6
+    7E8044110029E
+    7E803410D41
+    7E804410C10D5
+    7E8044110028A
+    7E803410D41
+    7E804410C10D4
+    7E8064100BE3FB813
+    7E804410C10A0
+    7E803410D41
+    7E80441100270
+- expected_values:
+    RPM: 1151.25
+  response: 7E804410C11FD
+- expected_values:
+    RPM: 1152
+  response: |-
+    7E804410C1200
+    7E804411001C0
+- expected_values:
+    RPM: 1177.25
+  response: |-
+    7E804410C1265
+    7E803410D47
+    7E8044110021D
+    7E803412FF0
+- expected_values:
+    RPM: 1202.75
+  response: |-
+    7E804410C12CB
+    7E803412F7F
+- expected_values:
+    RPM: 1176
+  response: |-
+    7E804410C12F5
+    7E803410D35
+    7E80441100280
+    7E803412F96
+    7E804410C1260
+- expected_values:
+    RPM: 1215.25
+  response: |-
+    7E804410C12FD
+    7E80641010007E500
+    7E8044110030E
+    7E803412FD6
+- expected_values:
+    RPM: 1215.5
+  response: |-
+    7E804410C12FE
+    7E803410D49
+    7E804411004C0
+- expected_values:
+    RPM: 1226.75
+  response: |-
+    7E804410C132B
+    7E80441448000
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 1231
+  response: |-
+    7E804410C133C
+    7E803410D30
+    7E804411002FF
+    7E80441423A75
+    7E80441448000
+- expected_values:
+    RPM: 1238.75
+  response: |-
+    7E804410C1356
+    7E804410C135B
+    7E80441423999
+- expected_values:
+    RPM: 1240.5
+  response: |-
+    7E804410C1364
+    7E803412FF3
+    7E804414239B5
+    7E80441448000
+    7E804410C1362
+- expected_values:
+    RPM: 1281.25
+  response: |-
+    7E804410C138D
+    7E8044142397D
+    7E80441448000
+    7E804410C1405
+- expected_values:
+    RPM: 1271.5
+  response: |-
+    7E804410C13DE
+    7E804410C13DE
+    7E803410D41
+    7E80441100230
+    7E803412FCD
+- expected_values:
+    RPM: 1272
+  response: |-
+    7E804410C13E5
+    7E803412FDD
+    7E80441448000
+    7E804410C13E0
+- expected_values:
+    RPM: 1284.5
+  response: |-
+    7E804410C13FD
+    7E803412FF1
+    7E80441448000
+    7E804410C1412
+- expected_values:
+    RPM: 1290
+  response: |-
+    7E804410C1428
+    7E803410D4D
+    7E80441100687
+    7E80441423962
+    7E80441448000
+- expected_values:
+    RPM: 1301.5
+  response: |-
+    7E804410C1456
+    7E80441100358
+    7E80441448000
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 1317.25
+  response: |-
+    7E804410C149A
+    7E8064100BE3FB813
+    7E804410C1490
+    7E803410D08
+    7E8044110065C
+    7E803412F84
+    7E80441423B52
+    7E804410C1495
+    7E803410D09
+    7E80441100642
+- expected_values:
+    RPM: 1375.5
+  response: |-
+    7E804410C157E
+    7E803410D4B
+    7E804411004F5
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 1350.25
+  response: |-
+    7E804410C15DC
+    7E804410C15DC
+    7E803410D35
+    7E80441100516
+    7E804410C1584
+    7E8064100BE3FB813
+    7E804410C1519
+    7E803410D35
+    7E80441100447
+- expected_values:
+    RPM: 1406.5
+  response: |-
+    7E804410C15FA
+    7E803410D53
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 1438.25
+  response: |-
+    7E804410C1679
+    7E803410D3B
+    7E8044110031B
+    7E80441448000
+- expected_values:
+    RPM: 1442.75
+  response: |-
+    7E804410C168B
+    7E804410C168B
+    7E803410D3A
+    7E80441100EAB
+    7E803412F66
+- expected_values:
+    RPM: 1458.75
+  response: |-
+    7E804410C16CB
+    7E803410D40
+    7E80441100558
+    7E803412FEA
+- expected_values:
+    RPM: 1462.75
+  response: |-
+    7E804410C16D5
+    7E804411005B7
+    7E804410C16DB
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 1425.75
+  response: |-
+    7E804410C16FB
+    7E804410C16BF
+    7E803410D44
+    7E803412F9B
+    7E80441100586
+    7E804410C1647
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 1480.25
+  response: |-
+    7E804410C1725
+    7E803410D32
+    7E803412FC0
+    7E804410C1721
+    7E804411007E7
+    7E804414238BD
+- expected_values:
+    RPM: 1484.25
+  response: |-
+    7E804410C1731
+    7E804410C1731
+    7E803410D3D
+    7E804411007EC
+    7E803412F8D
+- expected_values:
+    RPM: 1491.5
+  response: |-
+    7E804410C174E
+    7E803412FF3
+- expected_values:
+    RPM: 1411.5
+  response: |-
+    7E804410C176D
+    7E804410C1776
+    7E8064100BE3FB813
+    7E804410C1736
+    7E803410D3C
+    7E804411009DA
+    7E80441448000
+    7E804410C16DE
+    7E803410D3C
+    7E804411009F4
+    7E804410C16B5
+    7E803412FE8
+    7E8064100BE3FB813
+    7E804410C160E
+    7E803410D3C
+    7E8044110061B
+- expected_values:
+    RPM: 1511.75
+  response: |-
+    7E804410C1798
+    7E804410C179F
+    7E803410D3A
+    7E804414238A1
+    7E8044110097E
+- expected_values:
+    RPM: 1507.5
+  response: |-
+    7E804410C1799
+    7E804410C178E
+    7E80641010007E500
+- expected_values:
+    RPM: 1530
+  response: |-
+    7E804410C17E8
+    7E804411005B8
+    7E8044142397D
+    7E80441448000
+- expected_values:
+    RPM: 1536
+  response: |-
+    7E804410C1800
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 1580.5
+  response: |-
+    7E804410C18DA
+    7E804410C18C5
+    7E803410D42
+    7E8044110087F
+    7E80441448000
+    7E8064100BE3FB813
+    7E804410C18B2
+    7E803410D42
+    7E80441100875
+- expected_values:
+    RPM: 1597.75
+  response: |-
+    7E804410C18F7
+    7E803410D40
+    7E80441100513
+    7E803412FAD
+    7E8044142390F
+- expected_values:
+    RPM: 1598.75
+  response: |-
+    7E804410C18FB
+    7E803410D43
+- expected_values:
+    RPM: 1601
+  response: |-
+    7E804410C1904
+    7E804410C1904
+    7E803410D16
+    7E803412FD2
+- expected_values:
+    RPM: 1537.25
+  response: |-
+    7E804410C19F7
+    7E804411004DB
+    7E8064100BE3FB813
+    7E804410C1805
+    7E803410D4A
+    7E804411003F7
+- expected_values:
+    RPM: 1749.25
+  response: |-
+    7E804410C1B57
+    7E803412FCA
+    7E804410C1B55
+    7E803410D41
+    7E80441100833
+- expected_values:
+    RPM: 1835.25
+  response: |-
+    7E804410C1CA3
+    7E803410D33
+    7E80441101035
+    7E804410C1CAD
+- expected_values:
+    RPM: 1847.5
+  response: |-
+    7E804410C1CDE
+    7E80441100C22
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 2120.25
+  response: 7E804410C2121
+- expected_values:
+    RPM: 2172.75
+  response: |-
+    7E804410C218E
+    7E804414239D0
+    7E804410C21F3
+- expected_values:
+    RPM: 2162.5
+  response: |-
+    7E804410C21CA
+    7E80441101335
+    7E80441448000
+    7E80441423962
+- expected_values:
+    RPM: 2236.25
+  response: |-
+    7E804410C22C5
+    7E80441448000
+    7E803410D36
+    7E804411015BF
+    7E804410C22F1
+    7E803412F97
+- expected_values:
+    RPM: 2273.5
+  response: |-
+    7E804410C237B
+    7E804410C2386
+- expected_values:
+    RPM: 2368.25
+  response: |-
+    7E804410C24FC
+    7E804410C2501
+    7E803410D27
+- expected_values:
+    RPM: 2446.5
+  response: |-
+    7E804410C263A
+    7E804411017F6
+- expected_values:
+    RPM: 2542.5
+  response: |-
+    7E804410C27BA
+    7E803410D21
+    7E804411012CD
+- expected_values:
+    RPM: 2731
+  response: |-
+    7E804410C2AAC
+    7E803410D39
+    7E80641010007E500
+- expected_values:
+    RPM: 667
+  response: |-
+    7E8044110017D
+    7E804410C0A6C
+- expected_values:
+    RPM: 766.25
+  response: |-
+    7E804411001BD
+    7E804410C0BF9
+    7E80441448000
+    7E803410D22
+- expected_values:
+    RPM: 659
+  response: |-
+    7E80441448000
+    7E804410C0A44
+    7E803412F95
+    7E804410C0A3C
+    7E803410D00
+    7E80441100179
+    7E804410C0A4C
+    7E8064100BE3FB813
+- expected_values:
+    RPM: 595
+  response: |-
+    7E8064100BE3FB813
+    7E804410C094C

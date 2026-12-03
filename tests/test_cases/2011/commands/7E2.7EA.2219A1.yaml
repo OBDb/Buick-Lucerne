@@ -1,0 +1,48 @@
+command_id: 7E2.7EA.2219A1
+test_cases:
+- expected_values:
+    LUCERNE_GEAR_RAT_V2: 0
+  response: 7EA046219A100
+- expected_values:
+    LUCERNE_GEAR_RAT_V2: 0
+  response: |-
+    7EA046219A100
+    7EA06410080000001
+- expected_values:
+    LUCERNE_GEAR_RAT_V2: 0
+  response: |-
+    7EA046219A100
+    7EA06410100040000
+- expected_values:
+    LUCERNE_GEAR_RAT_V2: 45
+  response: |-
+    7EA046219A12D
+    7EA0441423600
+- expected_values:
+    LUCERNE_GEAR_RAT_V2: 64
+  response: |-
+    7EA046219A140
+    7EA0441423AFB
+- expected_values:
+    LUCERNE_GEAR_RAT_V2: 79
+  response: |-
+    7EA046219A14F
+    7EA044142324A
+- expected_values:
+    LUCERNE_GEAR_RAT_V2: 186
+  response: |-
+    7EA046219A1BA
+    7EA044142380D
+- expected_values:
+    LUCERNE_GEAR_RAT_V2: 195
+  response: |-
+    7EA046219A1C3
+    7EA0441423907
+- expected_values:
+    LUCERNE_GEAR_RAT_V2: 255
+  response: 7EA046219A1FF
+- expected_values:
+    LUCERNE_GEAR_RAT_V2: 255
+  response: |-
+    7EA046219A1FF
+    7EA06410080000001
